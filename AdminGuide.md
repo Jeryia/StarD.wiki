@@ -68,3 +68,7 @@ The main StarD configuration file is located in /var/starmade/stard/stard.cfg. T
 
 5. Now restart stard (sudo service stard restart should do it).
 6. You should now have the basic plugin loaded. Log in to your server, and type !core to check. If you get a ship core, thrusters and a power reactor from running that it's working :)
+
+
+## Logging
+All logs are stored in /var/starmade/stard/log/ for the main daemons, and /var/starmade/stard/log/plugins for all plugins.
