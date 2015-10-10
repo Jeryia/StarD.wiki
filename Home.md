@@ -10,7 +10,7 @@ Features:
 * Runs as a normal user (by default), thus is not as much of a security threat as some similar tools may be.
 
 ## Documentation
-* [[Installation|How to Install]]
-* [[AdminGuide|Administrator's Guide]]
-* [[PluginGuide|Writing Plugins]]
-* [[PluginReference|Plugin Writing Reference Manual]]
+* [[How to Install|Installation]]
+* [[Administrator's Guide|AdminGuide]]
+* [[Writing Plugins|PluginGuide]]
+* [[Plugin Writing Reference Manual|PluginReference]]
