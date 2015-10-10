@@ -7,6 +7,6 @@ This section is here to provide information on the Libraries, and serverEvents a
 
 
 ## Libraries
-* [stard_core] - Provides internal functions of stard (generally you don't need this)
-* [stard_lib] - Provides functions for talking to the starmade server, and a few other usefull things
-* [stard_log] - Provides a standardized logging mechanism.
+* [[stard_core]] - Provides internal functions of stard (generally you don't need this)
+* [[stard_lib]] - Provides functions for talking to the starmade server, and a few other usefull things
+* [[stard_log]] - Provides a standardized logging mechanism.
