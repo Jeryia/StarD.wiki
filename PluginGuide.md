@@ -157,3 +157,4 @@ If you login you should notice that you are receiving credits every 30 seconds.
 
 * To see what functions are available in the stard_lib and other useful information, see the [[reference]] section
 
+* There are several example plugins located in /var/starmade/stard/plugins.sample/ if you need examples.
