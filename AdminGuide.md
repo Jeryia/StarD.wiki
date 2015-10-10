@@ -44,7 +44,7 @@ Largely the items should be self explanatory. Note that the EXEC command can be 
 ```
 EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
 ```
-This means, start the starmade server with 1GB of memory, and allow it to grow up to 4GB(4096m).
+This means, start the starmade server with 1GB(1024m) of memory, and allow it to grow up to 4GB(4096m).
 
 
 ## StarD Configuration
