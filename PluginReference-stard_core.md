@@ -4,9 +4,9 @@ The stard_core library provides internal functionality to StarD itself. Generall
 
 ## Functions
 #### setup_core_env
-**INPUT1:** Location of the stard installation (generally called as ../.. from plugins)
-
 **DESC:** This function must be called before any others in the stard_core library. This sets up the stard_core environment so that the functions can perform their functions.
+
+**INPUT1:** Location of the stard installation (generally called as ../.. from plugins)
 
 **EXAMPLE:**
 ```
@@ -22,11 +22,11 @@ print "Active Plugins: @plugins\n";
 ```
 
 #### get_active_plugin_list
+**DESC:** Retrieves a list of plugins configured to be used. Does not check if the plugins are valid.
+
 **INPUT1:** none
 
 **OUTPUT:** list of active plugins
-
-**DESC:** Retrieves a list of plugins configured to be used. Does not check if the plugins are valid.
 
 **EXAMPLE:**
 ```
@@ -42,9 +42,9 @@ print "Active Plugins: @plugins\n";
 ```
 
 #### validate_plugins
-**INPUT1:** none
-
 **DESC:** Check all loaded plugins to see if they all can be loaded, complain to standard out if not.
+
+**INPUT1:** none
 
 **EXAMPLE:**
 ```
@@ -58,11 +58,11 @@ validate_plugins();
 ```
 
 #### plugin_server_event
+**DESC:** This is called to launch the server events used by plugins.
+
 **INPUT1:** Server event to call (see [[Server Events Reference|PluginReference/serverEvents]])
 
-INPUT*: Remaining inputs are the arguments to the given server event being called.
-
-**DESC:** This is called to launch the server events used by plugins.
+**INPUT2-***: Remaining inputs are the arguments to the given server event being called.
 
 **EXAMPLE:**
 ```
@@ -76,13 +76,13 @@ plugin_server_event("playerDeath", "Jeryia", '');
 ```
 
 #### plugin_command
+**DESC:** Launches a specific command as though a player had run it by typing !<command>.
+
 **INPUT1:** Plugin command to run
 
 **INPUT2:** Player that ran the command
 
-INPUT3-*: command arguments
-
-**DESC:** Launches a specific command as though a player had run it by typing !<command>.
+**INPUT3-***: command arguments
 
 **EXAMPLE:**
 ```
@@ -96,9 +96,9 @@ plugin_command("help", "Jeryia");
 ```
 
 #### server_messages
-**INPUT1:** message
-
 **DESC:** Takes in raw server logs and determines if they match a specific serverEvent. If so, that serverEvent is launched.
+
+**INPUT1:** message
 
 **EXAMPLE:**
 ```
@@ -112,9 +112,9 @@ server_messages("[SERVER][SPAWN] SPAWNING NEW CHARACTER FOR PlS[Jeryia [Jeryia]*
 ```
 
 #### chat_messages
-**INPUT1:** message
-
 **DESC:** Takes in raw chat messages from the server and determines if they are a command. If they are, launch it.
+
+**INPUT1:** message
 
 **EXAMPLE:**
 ```
