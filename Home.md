@@ -10,7 +10,14 @@ StarD is a server side wrapper for the starmade server. This is intended to offe
 * Runs as a normal user (by default), thus is not as much of a security threat as some similar tools may be.
 
 ## Documentation
+### StarD
 * [[How to Install|Installation]]
 * [[Administrator's Guide|AdminGuide]]
 * [[Writing Plugins|PluginGuide]]
 * [[Plugin Reference Manual|PluginReference]]
+
+### Stock Plugins
+Information on the Stock plugins that are located in /var/starmade/stard/plugins.sample
+* [[Base|plugins/Base]]
+* [[Bank|plugins/Bank]]
+* [[FreeStuff|plugins/FreeStuff]]
