@@ -2,7 +2,7 @@
 
 The stard_core library provides internal functionality to StarD itself. Generally speaking, unless you want to do something really crazy, you shouldn't need to use this library for plugins.
 
-## functions
+## Functions
 #### setup_core_env
 INPUT: Location of the stard installation (generally called as ../.. from plugins)
 
