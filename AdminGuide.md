@@ -7,7 +7,7 @@ This guide expects that StarD is installed and functional. If this is not the ca
 The initial configuration of the StarD will have no plugins loaded, and is largely just a fancy launcher for the starmade server. So there are no active commands loaded on the server, nothing in-game will be noticeable except that if you type !whatever it will tell you the command doesn't exit. If this is all you want, you're done!
 
 ## Daemon Configuration
-The daemon configuration file is located in /etc/sysconfig/stard or /etc/defaults/stard depending in your distro. The file should look something like this:
+The daemon configuration file is located in /etc/sysconfig/stard or /etc/defaults/stard depending in your distro. The purpose of this file is to allow a method to configure how stard and starmade are started when you run the command service stard start (or restart). The file should look something like this:
 
 ```
 #### stard 
