@@ -51,3 +51,7 @@ Check to ensure you have the following dependencies installed:
     ```
 
 8. If both of those come back ok, you should be set :). If not, it is now safe to begin crying :'(
+
+## Troubleshooting
+Issue: Server won't start
+First, be sure you put the Starmade-Starter.jar in /var/starmade/tools/. Then check /var/starmade/stard/log/stard-launcher.out, to see if it appears to be doing something (it may be waiting for the StarMade-Starter to finish downloading starmade.
