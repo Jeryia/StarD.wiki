@@ -25,5 +25,5 @@ The Base plugin provides some very basic commands to the server.
 **DESC:** Only works in astronaut mode. Will teleport the player 1 sector away, and give them a ship core, a power reactor, and two thrusters.
 
 ## ServerEvents
-## playerLogin, playerSpawn
+### playerLogin, playerSpawn
 **DESC:** These two work together to provide a welcome message to players that join the server. This only does something is welcome.txt exists at /var/starmade/StarMade/welcome.txt or /var/starmade/stard/plugins/base/welcome.txt. The contents of the file are displayed at player spawn after the login.
