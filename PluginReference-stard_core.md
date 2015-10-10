@@ -58,7 +58,7 @@ validate_plugins();
 ```
 
 #### plugin_server_event
-INPUT1: Server event to call (see [[Server Events Reference|PluginReferences/ServerEvents]]
+INPUT1: Server event to call (see [[Server Events Reference|PluginReference/serverEvents]])
 
 INPUT*: Remaining inputs are the arguments to the given server event being called.
 
