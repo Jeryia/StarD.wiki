@@ -285,6 +285,7 @@ stard_faction_delete(10001);
 
 #### stard_faction_list_bid
 **DESC:** Get faction data in a hash table using the faction id as the key
+
 **OUTPUT:** hash table in the format of %hash{factionID}{someField} = field data
 
 All fields available and what they are:
