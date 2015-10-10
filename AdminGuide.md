@@ -17,7 +17,7 @@ The daemon configuration file is located in /etc/sysconfig/stard or /etc/default
 baseDir="/var/starmade"
 
 # command that will be used to execute starmade
-EXEC="%JAVA% -Xms128m -Xmx4096m -jar StarMade.jar -server"
+EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
 
 # user to run stard as (Don't mess with this unless you know what your doing!)
 USER="starmade"
@@ -42,7 +42,7 @@ HYBRIDIZE=0
 ```
 Largely the items should be self explanatory. Note that the EXEC command can be used to set the amount of memory the starmade daemon has available.
 ```
-EXEC="%JAVA% -Xms128m -Xmx4096m -jar StarMade.jar -server"
+EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
 ```
 This means, start the starmade server with 1GB of memory, and allow it to grow up to 4GB(4096m).
 
