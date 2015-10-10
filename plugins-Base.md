@@ -1,0 +1,26 @@
+# Base Plugin
+The Base plugin provides some very basic commands to the server.
+
+## Commands
+### !core
+**DESC:** Provides the player with a ship core, a power reactor, and two thrusters
+
+### !help <topic>
+**DESC:** Prints out help information on all loaded plugins. It does this by reading the help.txt file in every plugin's directory. You can also select a topic if other plugins offer other topics to get help on.
+**INPUT1:** topic to get info on
+
+### !limits
+**DESC:** Prints out the contents of the limits.txt file either located in the /var/starmade/stard/plugins/Base/limits.txt or in /var/starmade/StarMade/limits.txt. This is intended to give the player information on the block limits for the server
+
+### !motd
+**DESC:** Prints out the server's motd for the player in question (it's the starmde motd if one is set)
+
+### !rules
+**DESC:** Prints out the contents of the rules.txt file either located in the /var/starmade/stard/plugins/Base/rules.txt or in /var/starmade/StarMade/rules.txt. This is intended to give the player information on the rules of the server
+
+### !shipcore
+**DESC:** Does the same thing as !core
+
+### !stuck
+**DESC:** Only works in astronaut mode. Will teleport the player 1 sector away, and give them a ship core, a power reactor, and two thrusters.
+
