@@ -4,11 +4,11 @@ stard_lib is the primary library for running commands against the starmade serve
 
 ## Functions
 #### stard_setup_run_env
-DESC: Sets up the stard environment for the functions to run in.
+**DESC:** Sets up the stard environment for the functions to run in.
 
-INPUT1: location of the stard home (generally this is '../..' for plugins)
+**INPUT1:** location of the stard home (generally this is '../..' for plugins)
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -19,11 +19,11 @@ stard_broadcast("Wahoo");
 ```
 
 #### stard_stdlib_set_debug
-DESC: Set the debug level for this library
+**DESC:** Set the debug level for this library
 
-INPUT1: level to set debugging. (1 will print out inputs and outputs to all functions except stard_cmd, bash_escape_chars, validate_env, and starmade_escape_chars). Setting this to 2 will get you all functions input and output.
+**INPUT1:** level to set debugging. (1 will print out inputs and outputs to all functions except stard_cmd, bash_escape_chars, validate_env, and starmade_escape_chars). Setting this to 2 will get you all functions input and output.
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -36,15 +36,15 @@ stard_broadcast("Wahoo");
 ```
 
 #### stard_read_config
-DESC: Used to read ini type config files
+**DESC:** Used to read ini type config files
 
-INPUT1: location of config file
+**INPUT1:** location of config file
 
-OUTPUT: 2d hash of config file contents
+**OUTPUT:** 2d hash of config file contents
 
 
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -57,14 +57,14 @@ print "Plugins: $config{General}{plugins}\n";
 ```
 
 #### stard_cmd
-DESC: Runs a starmade command against the running starmade server. (note that it's recommended that you use one of the below functions instead if available)
+**DESC:** Runs a starmade command against the running starmade server. (note that it's recommended that you use one of the below functions instead if available)
 
-INPUT1: (string) command to run against the server (should start with a /)
+**INPUT1:** (string) command to run against the server (should start with a /)
 
-OUTPUT: (array) newline delimited array of what the starmade server responded with.
+**OUTPUT:** (array) newline delimited array of what the starmade server responded with.
 
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -76,13 +76,13 @@ stard_cmd("/pm", "Jeryia", "hello");
 ```
 
 #### stard_broadcast
-DESC: Broadcast a server message to all players on the starmade server.
+**DESC:** Broadcast a server message to all players on the starmade server.
 
-INPUT1: message to broadcast
+**INPUT1:** message to broadcast
 
-OUTPUT: 1 if successful, 0 is not
+**OUTPUT:** 1 if successful, 0 is not
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -93,16 +93,16 @@ stard_broadcast("Hello Everyone!");
 ```
 
 #### stard_pm
-DESC: send a private message to a player
+**DESC:** send a private message to a player
 
-INPUT1: player to send message to
+**INPUT1:** player to send message to
 
-INPUT2: message to send
+**INPUT2:** message to send
 
-OUTPUT: 1 if successful, 0 if not
+**OUTPUT:** 1 if successful, 0 if not
 
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -113,11 +113,11 @@ stard_pm("Jeryia", "Hello Jeryia!");
 ```
 
 #### stard_run_if_admin
-DESC: If the given player is not an admin, exit and send them a message
+**DESC:** If the given player is not an admin, exit and send them a message
 
-INPUT1: player name
+**INPUT1:** player name
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -131,13 +131,13 @@ stard_broadcast("Jeryia is an admin!");
 ```
 
 #### stard_is_admin
-DESC: Check if a given player is an admin (note this only checks the admin.txt file, not the actual starmade server. We try to avoid directly communicating with the starmade server when possible to not interfere with it's operation.
+**DESC:** Check if a given player is an admin (note this only checks the admin.txt file, not the actual starmade server. We try to avoid directly communicating with the starmade server when possible to not interfere with it's operation.
 
-INPUT1: player name
+**INPUT1:** player name
 
-OUTPUT: 1 if player is an admin, 0 if not.
+**OUTPUT:** 1 if player is an admin, 0 if not.
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -154,11 +154,11 @@ else {
 ```
 
 #### stard_admin_list
-DESC: Get a list of the current admins from the admins.txt file
+**DESC:** Get a list of the current admins from the admins.txt file
 
-OUTPUT: array of admins.
+**OUTPUT:** array of admins.
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -172,9 +172,9 @@ stard_broadcast("Admin List: @admins");
 
 
 #### stard_player_list
-DESC: query the starmade server for all players and information about each one
+**DESC:** query the starmade server for all players and information about each one
 
-OUTPUT: hash table in the format of %hash{playerName}{somefield} = 'field data'
+**OUTPUT:** hash table in the format of %hash{playerName}{somefield} = 'field data'
 
 All fields available and what they are:
 
@@ -194,7 +194,7 @@ sector      The player's current sector (it's a space delimited string)
 
 ip            The player's ip address
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -208,11 +208,11 @@ stard_broadcast("Jeryia is at sector: $player_list{Jeryia}{sector}");
 ```
 
 #### stard_player_info
-DESC: query the starmade server for all players and information about each one
+**DESC:** query the starmade server for all players and information about each one
 
-INPUT1: player name
+**INPUT1:** player name
 
-OUTPUT: hash table in the format of %hash{playerName}{somefield} = 'field data'
+**OUTPUT:** hash table in the format of %hash{playerName}{somefield} = 'field data'
 
 All fields available and what they are:
 
@@ -232,7 +232,7 @@ sector      The player's current sector (it's a space delimited string)
 
 ip            The player's ip address
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -246,15 +246,15 @@ stard_broadcast("Jeryia is at sector: $player_info{sector}");
 ```
 
 #### stard_faction_create
-DESC: Creates a faction with a given leader
+**DESC:** Creates a faction with a given leader
 
-INPUT1: faction name
+**INPUT1:** faction name
 
-INPUT2: the leader of said faction
+**INPUT2:** the leader of said faction
 
-OUTPUT: 1 if successful, 0 if not
+**OUTPUT:** 1 if successful, 0 if not
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -266,13 +266,13 @@ stard_faction_create("Alpha Squadren", "Jeryia");
 ```
 
 #### stard_faction_delete
-DESC: Deletes a given faction
+**DESC:** Deletes a given faction
 
-INPUT1: faction id
+**INPUT1:** faction id
 
-OUTPUT: 1 if successful, 0 if not
+**OUTPUT:** 1 if successful, 0 if not
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -284,8 +284,8 @@ stard_faction_delete(10001);
 ```
 
 #### stard_faction_list_bid
-DESC: Get faction data in a hash table using the faction id as the key
-OUTPUT: hash table in the format of %hash{factionID}{someField} = field data
+**DESC:** Get faction data in a hash table using the faction id as the key
+**OUTPUT:** hash table in the format of %hash{factionID}{someField} = field data
 
 All fields available and what they are:
 
@@ -299,7 +299,7 @@ size          number of players in said faction
 
 points        number of faction points
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -313,10 +313,10 @@ stard_broadcast("Faction id 10001 has name: $faction_list{10001}{name}");
 ```
 
 #### stard_faction_list_bname
-DESC: Get faction data in a hash table using the faction name as the key. WARNING! the faction name is not necessarily unique, but it can be useful to search by faction name. this funcion is mostly for convenience, 
+**DESC:** Get faction data in a hash table using the faction name as the key. WARNING! the faction name is not necessarily unique, but it can be useful to search by faction name. this funcion is mostly for convenience, 
 use it carefully.
 
-OUTPUT: hash table in the format of %hash{factionName}{someField} = field data
+**OUTPUT:** hash table in the format of %hash{factionName}{someField} = field data
 
 All fields available and what they are:
 
@@ -330,7 +330,7 @@ size          number of players in said faction
 
 points        number of faction points
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -344,13 +344,13 @@ stard_broadcast("Faction Alpha Squadren has id: $faction_list{Alpha Squadren}{id
 ```
 
 #### stard_faction_list_members
-DESC: Get a list of the players in a given faction
+**DESC:** Get a list of the players in a given faction
 
-INPUT1: faction id
+**INPUT1:** faction id
 
-OUTPUT: array holding each faction member
+**OUTPUT:** array holding each faction member
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -364,15 +364,15 @@ stard_broadcast("Faction 10001 has members: @members");
 ```
 
 #### stard_give_credits
-DESC: Give credits to player (note you can give a negative number to take them away as well.
+**DESC:** Give credits to player (note you can give a negative number to take them away as well.
 
-INPUT1: Player name
+**INPUT1:** Player name
 
-INPUT2: Amount to give the player
+**INPUT2:** Amount to give the player
 
-OUTPUT: 1 is success, 0 if failure
+**OUTPUT:** 1 is success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -384,17 +384,17 @@ stard_give_credits("Jeryia", 1000000);
 ```
 
 #### stard_give_item
-DESC: Give the player specified item (name)
+**DESC:** Give the player specified item (name)
 
-INPUT1: Player to give the item to
+**INPUT1:** Player to give the item to
 
-INPUT2: Name of the item to give
+**INPUT2:** Name of the item to give
 
-INPUT3: Amount of item to give
+**INPUT3:** Amount of item to give
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -406,17 +406,17 @@ stard_give_item("Jeryia", "Thrusters", 1);
 ```
 
 #### stard_give_item_id
-DESC: Give the player specified item (name)
+**DESC:** Give the player specified item (name)
 
-INPUT1: Player to give the item to
+**INPUT1:** Player to give the item to
 
-INPUT2: Id of the item to give
+**INPUT2:** Id of the item to give
 
-INPUT3: Amount of item to give
+**INPUT3:** Amount of item to give
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -428,15 +428,15 @@ stard_give_item("Jeryia", 1, 1);
 ```
 
 #### stard_give_all_items
-DESC: Give specified player all items (usefull for taking away all items ironically)
+**DESC:** Give specified player all items (usefull for taking away all items ironically)
 
-INPUT1: Player to give to
+**INPUT1:** Player to give to
 
-INPUT2: Amount to give them
+**INPUT2:** Amount to give them
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -448,19 +448,19 @@ stard_give_all_items("Jeryia", -20000);
 ```
 
 #### stard_despawn_sector
-DESC: Despawns all entities in the given sector that start with the given name
+**DESC:** Despawns all entities in the given sector that start with the given name
 
-INPUT1: pattern of entity to delete (give it '' if you want everything)
+**INPUT1:** pattern of entity to delete (give it '' if you want everything)
 
-INPUT2: mode (used,unused, or all)
+**INPUT2:** mode (used,unused, or all)
 
-INPUT3: shipOnly (true or false)
+**INPUT3:** shipOnly (true or false)
 
-INPUT4: sector (space delimited string)
+**INPUT4:** sector (space delimited string)
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -473,17 +473,17 @@ stard_despawn_sector('', 'all', 0, '2 2 2');
 
 
 #### stard_despawn_all
-DESC: Despawns all entities in the given sector that start with the given name
+**DESC:** Despawns all entities in the given sector that start with the given name
 
-INPUT1: pattern of entity to delete (give it '' if you want everything)
+**INPUT1:** pattern of entity to delete (give it '' if you want everything)
 
-INPUT2: mode (used,unused, or all)
+**INPUT2:** mode (used,unused, or all)
 
-INPUT3: shipOnly (true or false)
+**INPUT3:** shipOnly (true or false)
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -494,21 +494,21 @@ stard_despawn_all('', 'all', 0);
 ```
 
 #### stard_spawn_entity
-DESC: Spawn the given blueprint with the given name
+**DESC:** Spawn the given blueprint with the given name
 
-INPUT1: Blueprint to use
+**INPUT1:** Blueprint to use
 
-INPUT2: Name to give the entity (careful, this needs to be unique in the game
+**INPUT2:** Name to give the entity (careful, this needs to be unique in the game
 
-INPUT3: Sector to spawn the entity in (space separated list)
+**INPUT3:** Sector to spawn the entity in (space separated list)
 
-INPUT4: Faction id of the faction the entity is to belong to
+**INPUT4:** Faction id of the faction the entity is to belong to
 
-INPUT5: true if ai is to be active, false if not.
+**INPUT5:** true if ai is to be active, false if not.
 
-OUTPUT: 1 if success, 0 if failure.
+**OUTPUT:** 1 if success, 0 if failure.
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -519,23 +519,23 @@ stard_spawn_entity('Isanth-VI', "Doom", '2 2 2', -1, 1);
 ```
 
 #### stard_spawn_entity_pos
-DESC: Spawn the given blueprint with the given name
+**DESC:** Spawn the given blueprint with the given name
 
-INPUT1: Blueprint to use
+**INPUT1:** Blueprint to use
 
-INPUT2: Name to give the entity (carefull, this needs to be unique in the game
+**INPUT2:** Name to give the entity (carefull, this needs to be unique in the game
 
-INPUT3: Sector to spawn the entity in (space seperated list)
+**INPUT3:** Sector to spawn the entity in (space seperated list)
 
-INPUT4: POS to spawn the entity in (space seperated list)
+**INPUT4:** POS to spawn the entity in (space seperated list)
 
-INPUT5: Faction id of the faction the entity is to belong to
+**INPUT5:** Faction id of the faction the entity is to belong to
 
-INPUT6: true if ai is to be active, false if not.
+**INPUT6:** true if ai is to be active, false if not.
 
-OUTPUT: 1 if success, 0 if failure.
+**OUTPUT:** 1 if success, 0 if failure.
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -546,13 +546,13 @@ stard_spawn_entity_pos('Isanth-VI', "Doom", '2 2 2', '100 0 0', -1, 1);
 ```
 
 #### stard_search 
-DESC: Locate ships/stations that start with the given pattern
+**DESC:** Locate ships/stations that start with the given pattern
 
-INPUT1: pattern
+**INPUT1:** pattern
 
-OUTPUT: hash of result ships -> sector
+**OUTPUT:** hash of result ships -> sector
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -569,17 +569,17 @@ foreach my $ship (keys %ships) {
 
 
 #### stard_faction_mod_relations
-DESC: Set the relations between two factions
+**DESC:** Set the relations between two factions
 
-INPUT1: faction id of firest faction
+**INPUT1:** faction id of firest faction
 
-INPUT2: faction id of second faction
+**INPUT2:** faction id of second faction
 
-INPUT3: relation (ally,enemy, or neutral)
+**INPUT3:** relation (ally,enemy, or neutral)
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -590,13 +590,13 @@ stard_faction_mod_relations(10001, 10002, 'enemy');
 ```
 
 #### stard_faction_set_all_relations
-DESC: Set the relations between all factions
+**DESC:** Set the relations between all factions
 
-INPUT1: relation (ally,enemy, or neutral
+**INPUT1:** relation (ally,enemy, or neutral
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -607,15 +607,15 @@ stard_faction_set_all_relations('neutral');
 ```
 
 #### stard_faction_add_member
-DESC: Add a player to a given faction.
+**DESC:** Add a player to a given faction.
 
-INPUT1: name of the player to add to the faction
+**INPUT1:** name of the player to add to the faction
 
-INPUT2: faction id of faction to join
+**INPUT2:** faction id of faction to join
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -626,15 +626,15 @@ stard_faction_add_member("Jeryia", 10001);
 ```
 
 #### stard_faction_del_member
-DESC: Remove a player from a faction
+**DESC:** Remove a player from a faction
 
-INPUT1: Name of the player to remove from the faction
+**INPUT1:** Name of the player to remove from the faction
 
-INPUT2: faction id of the faction to remove the player from
+**INPUT2:** faction id of the faction to remove the player from
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -645,15 +645,15 @@ stard_faction_del_member("Jeryia", 10001);
 ```
 
 #### stard_change_sector_for
-DESC: Change the current sector for a player
+**DESC:** Change the current sector for a player
 
-INPUT1: name of the player you want to change the sector of
+**INPUT1:** name of the player you want to change the sector of
 
-INPUT2: sector to put the player (space delimited list)
+**INPUT2:** sector to put the player (space delimited list)
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -664,17 +664,17 @@ stard_change_sector_for("Jeryia", '2 2 2');
 ```
 
 #### stard_sector_chmod
-DESC: Change the properties of a sector
+**DESC:** Change the properties of a sector
 
-INPUT1: sector to put the player (space delimited list)
+**INPUT1:** sector to put the player (space delimited list)
 
-INPUT2: add/remove
+**INPUT2:** add/remove
 
-INPUT3: setting (peace, protected, noenter, noexit, noindications, nofploss)
+**INPUT3:** setting (peace, protected, noenter, noexit, noindications, nofploss)
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -683,11 +683,11 @@ stard_sector_chmod('2 2 2', 'add', 'protect');
 ```
 
 #### stard_sector_info
-DESC: Get a hash of the sector information. Includes entities in the sector
+**DESC:** Get a hash of the sector information. Includes entities in the sector
 
-INPUT1: sector coords in space seperated list (ie "2 2 2")
+**INPUT1:** sector coords in space seperated list (ie "2 2 2")
 
-OUTPUT: hash of sector data format below:
+**OUTPUT:** hash of sector data format below:
 
 general data (3d hash even though we only need 2d due to limitations of perl
 
@@ -701,7 +701,7 @@ $sector_info{entity}{$name}{faction}
 
 $sector_info{entity}{$name}{pos}
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -719,13 +719,13 @@ foreach my $entity (keys %{$stard_sector_info{entity}}) {
 ```
 
 #### stard_set_spawn_player
-DESC: Set the player's current position to be that player's spawn sector
+**DESC:** Set the player's current position to be that player's spawn sector
 
-INPUT1: name of player
+**INPUT1:** name of player
 
-OUTPUT: 1 if success, 0 if failure
+**OUTPUT:** 1 if success, 0 if failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -736,11 +736,11 @@ stard_set_spawn_player("Jeryia");
 ```
 
 #### stard_read_starmade_server_config
-DESC: Get the curent starmade config file in hash format
+**DESC:** Get the curent starmade config file in hash format
 
-OUTPUT: hash of starmade config file
+**OUTPUT:** hash of starmade config file
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -754,13 +754,13 @@ stard_broadcast("Server spawn is at $config{DEFAULT_SPAWN_SECTOR_X} $config{DEFA
 ```
 
 #### stard_get_starmade_conf_field
-DESC: get a specific field from the starmade config file
+**DESC:** get a specific field from the starmade config file
 
-INPUT1: field to grab
+**INPUT1:** field to grab
 
-OUTPUT: value of field
+**OUTPUT:** value of field
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -774,13 +774,13 @@ stard_broadcast("Max players on this server: $max_players");
 ```
 
 #### stard_get_main_conf_field
-DESC: get a specific field from the stard.cfg file
+**DESC:** get a specific field from the stard.cfg file
 
-INPUT1: field to grab
+**INPUT1:** field to grab
 
-OUTPUT: value of field
+**OUTPUT:** value of field
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -794,15 +794,15 @@ stard_broadcast("Loaded plugins: $plugins");
 ```
 
 #### stard_teleport_to
-DESC: change the position of the player in a given sector. (Note this does not seem to work in astronaut mode)
+**DESC:** change the position of the player in a given sector. (Note this does not seem to work in astronaut mode)
 
-INPUT1: Player Name
+**INPUT1:** Player Name
 
-INPUT2: coords (space seperated list or floats)
+**INPUT2:** coords (space seperated list or floats)
 
-OUTPUT: success or failure
+**OUTPUT:** success or failure
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -814,15 +814,15 @@ stard_teleport_to("Jeryia", '3.2 100.3 10');
 ```
 
 #### stard_loc_distance
-DESC: Return the distance between two locations (sectors or pos)
+**DESC:** Return the distance between two locations (sectors or pos)
 
-INPUT1: location 1 (space seperated list)
+**INPUT1:** location 1 (space seperated list)
 
-INPUT2: location 2 (space seperated list)
+**INPUT2:** location 2 (space seperated list)
 
-OUTPUT: distance between the points (float)
+**OUTPUT:** distance between the points (float)
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -835,15 +835,15 @@ stard_broadcast("sectors '1 1 1' and '2 2 2' are $distance apart");
 ```
 
 #### stard_location_add
-DESC: Add two location strings together (sectors or pos).
+**DESC:** Add two location strings together (sectors or pos).
 
-INPUT1: location string (space delimited list)
+**INPUT1:** location string (space delimited list)
 
-INPUT2: location string (space delimited list)
+**INPUT2:** location string (space delimited list)
 
-OUTPUT: added location strings (space delimited list)
+**OUTPUT:** added location strings (space delimited list)
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
@@ -856,11 +856,11 @@ stard_broadcast("said sector: $sector");
 ```
 
 #### stard_last_output
-DESC: Get the last recorded output from starmade. Useful if you don't know why a command failed
+**DESC:** Get the last recorded output from starmade. Useful if you don't know why a command failed
 
-OUTPUT: (string) output of last run command
+**OUTPUT:** (string) output of last run command
 
-Example:
+**EXAMPLE:**
 ```
 #!perl
 
