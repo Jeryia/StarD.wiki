@@ -13,4 +13,4 @@ StarD is a server side wrapper for the starmade server. This is intended to offe
 * [[How to Install|Installation]]
 * [[Administrator's Guide|AdminGuide]]
 * [[Writing Plugins|PluginGuide]]
-* [[Plugin Writing Reference Manual|PluginReference]]
+* [[Plugin Reference Manual|PluginReference]]
