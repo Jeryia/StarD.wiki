@@ -1,8 +1,7 @@
 # Writing a StarD plugin
-This purpose of this tutorial is to build a plugin for stard. If that's why your here, then you're in the right place.
+This purpose of this tutorial is to build a plugin for stard. 
 
-
-We you are expected to know/have right now:
+Requirements:
 - A basic understanding of perl (This tutorial will use perl to write the plugin, though you can use other languages to write plugins if you wish)
 - StarD installed and functional
 - A basic understanding of the Unix command line
@@ -13,18 +12,18 @@ We you are expected to know/have right now:
 
 In order to get started, you will need to be on the server running StarD, and have some form of editor available to you such as vim, nano, gedit, etc.
 
-The main concept that you must understand for writing a plugin is the plugin directory(some may think of this as a folder). To start making a plugin, create a directory with the name of the plugin you want to make. For the purpose of this exercise we'll use the name MyPlugin.
+The main concept that you must understand to write a plugin is the plugin directory (some may think of this as a folder). To start making a plugin, create a directory with the name of the plugin you want to make. For the purpose of this exercise we'll use the name MyPlugin.
 
-With the creation of that directory, you now have a plugin. If you where to place that directory in the stard plugins directory, and add it to the plugin list, stard will hapily load it. Now, your plugin doesn't do anything yet, as you haven't written anything yet.
+With the creation of that directory, you have a plugin. If you were to place that directory in the stard plugins directory, and add it to the plugin list, stard would happily load it. However, your plugin doesn't do anything, as you haven't written anything in it yet.
 
-Move the directory you created to the plugins folder for stard, by default this is located in /var/starmade/stard/plugins. Move the MyPlugin directory to the stard plugins folder (mv MyPlugin /var/starmade/stard/plugins/ should work). Now open /var/starmade/stard/stard.cfg and add MyPlugin to the plugin list (should look something like this plugins=MyPlugin). Now restart stard (this will take a few seconds).
+Move the directory you created to the plugins folder for stard, by default this is located in /var/starmade/stard/plugins. In our example this would be: mv MyPlugin /var/starmade/stard/plugins/. Now open /var/starmade/stard/stard.cfg and add MyPlugin to the plugin list (should look something like this plugins=MyPlugin). Now restart stard (this will take a few seconds).
 
 
 ## Creating a Server Command
 
 A server command is an action that is performed when a starmade player types !name and expects something to happen. So when someone types !pay yeller 10, pay is the command that is to be executed, and yeller and 10 are it's arguments.
 
-Before we make our own command, we need a the commands directory in your plugin's directory. Create a directory in your plugin's directory named commands. So you should now have a directory structure that looks like this: /var/starmade/stard/plugins/MyPlugin/commands.
+Before you make your own command, you need to add a commands directory inside your plugin's directory. Create a directory in your plugin's directory named commands. So you should now have a directory structure that looks like this: /var/starmade/stard/plugins/MyPlugin/commands.
 
 Let's create the command !hello that will broadcast a message out to the server. Open your favorite editor, and create a file named hello in the commands directory you just created.
 ```
