@@ -11,33 +11,33 @@ The daemon configuration file is located in /etc/sysconfig/stard or /etc/default
 
 ```
 #### stard 
-# Deamon configuration for the rool level scripts.
+# Deamon configuration for the root level scripts.
 
-# primary directory that starmade will function out of. (Don't mess with this unless you know what your doing!)
+# primary directory that starmade will function out of. (Don't mess with this unless you know what you're doing!)
 baseDir="/var/starmade"
 
 # command that will be used to execute starmade
 EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
 
-# user to run stard as (Don't mess with this unless you know what your doing!)
+# user to run stard as (Don't mess with this unless you know what you're doing!)
 USER="starmade"
 
-# group to run stard as (Don't mess with this unless you know what your doing!)
+# group to run stard as (Don't mess with this unless you know what you're doing!)
 GROUP="starmade"
 
 # Amount of warning to give users before the server shuts down or restarts
 SHUTDOWN_TIME="10"
 
-# Directory to run stard out of (Don't mess with this unless you know what your doing!)
+# Directory to run stard out of (Don't mess with this unless you know what you're doing!)
 SERVER_DIR="$baseDir/StarMade"
 
-# Location to backup the server area to (Don't mess with this unless you know what your doing!)
+# Location to backup the server area to (Don't mess with this unless you know what you're doing!)
 BACKUP_DIR="$baseDir/StarMade-backup"
 
 # If set to 1, server will automatically restart on crash
 AUTO_RESTART=0
 
-# Hybridize (Don't mess with this unless you know what your doing!)
+# Hybridize (Don't mess with this unless you know what you're doing!)
 HYBRIDIZE=0
 ```
 Largely the items should be self explanatory. Note that the EXEC command can be used to set the amount of memory the starmade daemon has available.
@@ -51,7 +51,7 @@ This means, start the starmade server with 1GB(1024m) of memory, and allow it to
 The main StarD configuration file is located in /var/starmade/stard/stard.cfg. This file controls how to it talks to starmade. Most of what's in there you shouldn't mess with, however, it does control what plugins to load.
 
 ## Loading A Plugin
-1. First find a plugin you want to load. A few plugins come with StarD that are located in /var/starmade/stard/plugins.sample
+1. First find a plugin you want to load. A few plugins that come with StarD are located in /var/starmade/stard/plugins.sample
 2. Be sure to unzip or otherwise decompress the plugin (The plugin is a directory). The sample plugins are already decompressed so you don't need to worry about that.
 3. Place the Plugin in /var/starmade/stard/plugins/. So for this excise we'll load the Base plugin using the command line:
     ```
