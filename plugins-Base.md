@@ -13,7 +13,7 @@ The Base plugin provides some very basic commands to the server.
 **DESC:** Prints out the contents of the limits.txt file either located in the /var/starmade/stard/plugins/Base/limits.txt or in /var/starmade/StarMade/limits.txt. This is intended to give the player information on the block limits for the server
 
 ### !motd
-**DESC:** Prints out the server's motd for the player in question (it's the starmde motd if one is set)
+**DESC:** Prints out the server's motd for the player in question (it's the starmade motd if one is set)
 
 ### !rules
 **DESC:** Prints out the contents of the rules.txt file either located in the /var/starmade/stard/plugins/Base/rules.txt or in /var/starmade/StarMade/rules.txt. This is intended to give the player information on the rules of the server
