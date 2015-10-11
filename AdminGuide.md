@@ -55,7 +55,7 @@ The main StarD configuration file is located in /var/starmade/stard/stard.cfg. T
 2. Be sure to unzip or otherwise decompress the plugin (The plugin is a directory). The sample plugins are already decompressed so you don't need to worry about that.
 3. Place the Plugin in /var/starmade/stard/plugins/. So for this excise we'll load the Base plugin using the command line:
     ```
-    cp -r /var/starmade/stard/plugins.sample/Base /var/starmade/stard/plugins/
+    cp -rp /var/starmade/stard/plugins.sample/Base /var/starmade/stard/plugins/
     ```
 
 4. Next we will add the plugin to the list of plugins in the stard.cfg file. Open up /var/starmade/stard/stard.cfg with your favourite editor, and add Base to the plugins variable like so:
