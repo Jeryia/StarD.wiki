@@ -84,7 +84,7 @@ stard_pm($recipient, "$player has given you $amount credits!");
 
 ```
 
-Now open up starmade and connect to your server again, and type the command !give_credits <player name> 10000000. That player should get 1000000 credits and a message on who gave it to them. Note that this creates credits out of thin air, and does not subtract from the credits you have. 
+Now open up starmade and connect to your server again, and type the command !give_credits \<player name\> 10000000. That player should get 1000000 credits and a message on who gave it to them. Note that this creates credits out of thin air, and does not subtract from the credits you have. 
 
 You should now have the basics for making in game commands with StarD. You can see what other functions to call other than the few listed here in the [[reference]] section.
 
@@ -153,7 +153,7 @@ If you login you should notice that you are receiving credits every 30 seconds.
 
 * You can use other launguages to write plugins. Perl is the only one that currently supports a library of functions, however, you can still can run starmade commands with the /var/starmade/stard/bin/stard_cmd executable. Simply make a system call with the command as the argument. Any linux executable can be used with starmade, however, do be careful about the language you use as some languages such as bash are vulnerable to injection attacks.
 
-* If you place a help.txt file in your plugin's directory the !help function within the Base plugin will read it and output it when printing out the help message. You can also create !help topics by creating help_<topic>.txt files in your plugins main directory (those get called when you type !help <topic>).
+* If you place a help.txt file in your plugin's directory the !help function within the Base plugin will read it and output it when printing out the help message. You can also create !help topics by creating help_\<topic\>.txt files in your plugins main directory (those get called when you type !help \<topic\>).
 
 * To see what functions are available in the stard_lib and other useful information, see the [[reference]] section
 
