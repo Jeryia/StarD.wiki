@@ -17,7 +17,7 @@ StarD is a server side wrapper for the starmade server. This is intended to offe
 * [[Plugin Reference Manual|PluginReference]]
 
 ### Stock Plugins
-Information on the Stock plugins that are located in /var/starmade/stard/plugins.sample
+Information on the stock plugins that are located in /var/starmade/stard/plugins.sample
 * [[Base|plugins/Base]]
 * [[Bank|plugins/Bank]]
 * [[FreeStuff|plugins/FreeStuff]]
