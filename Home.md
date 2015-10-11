@@ -10,7 +10,7 @@ StarD is a server side wrapper for the starmade server. This is intended to offe
 * Runs as a normal user (by default), thus is not as much of a security threat as some similar tools may be.
 
 #### Limitations
-StarD does not actually modify starmade in any way, it uses server commands to enact changes on the starmade server, and reads in server logs to determine when to trigger things.
+StarD does not actually modify starmade in any way, it uses server commands to enact changes on the starmade server, and reads in server logs to determine when to trigger things. This has the advantage of not needing to be updated every time starmade is. However, It also means that it's ability to effect the starmade is limited to those commands.
 
 ## Documentation
 ### StarD
