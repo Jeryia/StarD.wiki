@@ -86,7 +86,7 @@ stard_pm($recipient, "$player has given you $amount credits!");
 
 Now open up starmade and connect to your server again, and type the command !give_credits \<player name\> 10000000. That player should get 1000000 credits and a message on who gave it to them. Note that this creates credits out of thin air, and does not subtract from the credits you have. 
 
-You should now have the basics for making in game commands with StarD. You can see what other functions to call other than the few listed here in the [[reference]] section.
+You should now have the basics for making in game commands with StarD. You can see what other functions to call other than the few listed here in the [[PluginReference]] section.
 
 
 ## Creating a Server Event
