@@ -9,6 +9,9 @@ StarD is a server side wrapper for the starmade server. This is intended to offe
 * Server side only plugins (all players need to do is login to get the plugin functionality)
 * Runs as a normal user (by default), thus is not as much of a security threat as some similar tools may be.
 
+#### Limitations
+StarD does not actually modify starmade in any way, it uses server commands to enact changes on the starmade server, and reads in server logs to determine when to trigger things.
+
 ## Documentation
 ### StarD
 * [[How to Install|Installation]]
