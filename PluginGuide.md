@@ -117,9 +117,9 @@ You can see a list of possible serverEvents in the [[PluginReference]] section.
 
 ## Creating a Daemon
 
-A plugin's daemon is a background process that runs in the background and performs some actions. An example of a use for a daemon: if you want to give all online players 3000 credits every 30 seconds, a daemon would be best for that kind of activity.
+A plugin's daemon is a process that runs in the background and performs some actions. An example of a use for a daemon: if you want to give all online players 3000 credits every 30 seconds, a daemon would be best for that kind of activity.
 
-To create a daemon, simply create a file named daemon in your plugin's directory. Each plugin can only have one daemon for the sake of simplicity. For this exercise we'll create a daemon that gives all players on the server credits every 5 seconds (like our example above). Open a new file called daemon in your plugin's directory and put the following code in it:
+To create a daemon, simply create a file named daemon in your plugin's directory. Each plugin can only have one daemon for the sake of simplicity. For this exercise we'll create a daemon that gives all players on the server credits every 30 seconds (like our example above). Open a new file called daemon in your plugin's directory and put the following code in it:
 
 ```
 #!perl
@@ -151,7 +151,7 @@ If you login you should notice that you are receiving credits every 30 seconds.
 
 * You may have noticed the #!perl at the beginning of each of the scripts we created. This is a feature of stard. This is used so that you don't need to know the location of the perl binary on the server the plugin is running on. If you use a #!perl stard will see this and and will use whatever perl it knows about to launch the script. This is to increase the the cross compatibility of the script, so that it does not need perl to be in a specific location. This is also provided for python and bash.
 
-* You can use other launguages to write plugins. Perl is the only one that currently supports a library of functions, however, you can still can run starmade commands with the /var/starmade/stard/bin/stard_cmd executable. Simply make a system call with the command as the argument. Any linux executable can be used with starmade, however, do be careful about the language you use as some languages such as bash are vulnerable to injection attacks.
+* You can use other languages to write plugins. Perl is the only one that currently supports a library of functions, however, you can still can run starmade commands with the /var/starmade/stard/bin/stard_cmd executable. Simply make a system call with the command as the argument. Any linux executable can be used with starmade, however, do be careful about the language you use as some languages such as bash are vulnerable to injection attacks.
 
 * If you place a help.txt file in your plugin's directory the !help function within the Base plugin will read it and output it when printing out the help message. You can also create !help topics by creating help_\<topic\>.txt files in your plugins main directory (those get called when you type !help \<topic\>).
 
