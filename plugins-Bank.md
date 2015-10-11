@@ -7,16 +7,20 @@ This provides the player with a method to store their hard earned credits in a b
 
 ### !deposit
 **DESC:** Deposit credits from what the player has on hand into the bank.
-INPUT1: Amount to deposit
+
+**INPUT1:** Amount to deposit
 
 ### !pay
 **DESC:** pay another player credits.
-INPUT1: player to pay
-INPUT2: amount to pay them
+
+**INPUT1:** player to pay
+
+**INPUT2:** amount to pay them
 
 ### !withdraw
 **DESC:** Pull money out of the bank
-INPUT1: Amount to withdraw.
+
+**INPUT1:** Amount to withdraw.
 
 
 
