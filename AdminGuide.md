@@ -71,7 +71,7 @@ The main StarD configuration file is located in /var/starmade/stard/stard.cfg. T
 
 
 ## Logging
-All logs are stored in /var/starmade/stard/log/ for the main daemons, and /var/starmade/stard/log/plugins for all plugins.
+All logs are stored in /var/starmade/stard/log/ for the main daemons, and /var/starmade/stard/log/plugins for all plugins. Note that the logs rotate each time the server restarts.
 ### log files
-* stard-launcher.log - A log of the launcher. Generally doesn't say much, but can be helpful if the server won't start.
+* stard-launcher.out - A log of the launcher. Generally doesn't say much, but can be helpful if the server won't start.
 * stard-multiplexer.log - Basically logs all actions sent to the plugins. If the multiplexer isn't running, your plugins won't be able to do anything.
