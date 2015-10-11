@@ -112,7 +112,7 @@ stard_broadcast("$player has Spawned!");
 
 Run the command `chmod 755 playerSpawn` against the file you created. Then, try logging into your server, and see the spawn message when you spawn.
 
-You can see a list of possible serverEvents in the reference section.
+You can see a list of possible serverEvents in the [[PluginReference]] section.
 
 
 ## Creating a Daemon
@@ -155,6 +155,6 @@ If you login you should notice that you are receiving credits every 30 seconds.
 
 * If you place a help.txt file in your plugin's directory the !help function within the Base plugin will read it and output it when printing out the help message. You can also create !help topics by creating help_\<topic\>.txt files in your plugins main directory (those get called when you type !help \<topic\>).
 
-* To see what functions are available in the stard_lib and other useful information, see the [[reference]] section
+* To see what functions are available in the stard_lib and other useful information, see the [[PluginReference]] section
 
 * There are several example plugins located in /var/starmade/stard/plugins.sample/ if you need examples.
