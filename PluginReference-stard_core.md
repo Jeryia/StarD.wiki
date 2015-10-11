@@ -42,7 +42,7 @@ print "Active Plugins: @plugins\n";
 ```
 
 #### validate_plugins
-**DESC:** Check all loaded plugins to see if they all can be loaded, complain to standard out if not.
+**DESC:** Check all loaded plugins to see if they can be loaded, complain to standard out if not.
 
 **INPUT1:** none
 
