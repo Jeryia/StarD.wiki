@@ -1,5 +1,5 @@
 # FreeStuff Plugin
-The FreeStuff plugin provides a method to allow players on the server get get certain items for free.
+The FreeStuff plugin provides a method to allow players on the server to get certain items for free.
 
 ## Commands
 ### !get <item>
