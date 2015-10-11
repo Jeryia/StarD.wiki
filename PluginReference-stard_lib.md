@@ -131,7 +131,8 @@ stard_broadcast("Jeryia is an admin!");
 ```
 
 #### stard_is_admin
-**DESC:** Check if a given player is an admin (note this only checks the admin.txt file, not the actual starmade server. We try to avoid directly communicating with the starmade server when possible to not interfere with it's operation.
+**DESC:** Check if a given player is an admin (note this only checks the admin.txt file, not the actual starmade server. We try to avoid directly communicating with the starmade server when possible to not interfere with it
+s operation.
 
 **INPUT1:** player name
 
@@ -261,7 +262,7 @@ stard_broadcast("Jeryia is at sector: $player_info{sector}");
 require '../../lib/stard_lib.pm';
 stard_setup_run_env('../..');
 
-stard_faction_create("Alpha Squadren", "Jeryia");
+stard_faction_create("Alpha Squadron", "Jeryia");
 
 ```
 
@@ -314,7 +315,7 @@ stard_broadcast("Faction id 10001 has name: $faction_list{10001}{name}");
 ```
 
 #### stard_faction_list_bname
-**DESC:** Get faction data in a hash table using the faction name as the key. WARNING! the faction name is not necessarily unique, but it can be useful to search by faction name. this funcion is mostly for convenience, 
+**DESC:** Get faction data in a hash table using the faction name as the key. WARNING! the faction name is not necessarily unique, but it can be useful to search by faction name. this function is mostly for convenience, 
 use it carefully.
 
 **OUTPUT:** hash table in the format of %hash{factionName}{someField} = field data
@@ -340,7 +341,7 @@ stard_setup_run_env('../..');
 
 my %faction_list = %{stard_faction_list_bname()};
 
-stard_broadcast("Faction Alpha Squadren has id: $faction_list{Alpha Squadren}{id}");
+stard_broadcast("Faction Alpha Squadron has id: $faction_list{Alpha Squadron}{id}");
 
 ```
 
@@ -429,7 +430,7 @@ stard_give_item("Jeryia", 1, 1);
 ```
 
 #### stard_give_all_items
-**DESC:** Give specified player all items (usefull for taking away all items ironically)
+**DESC:** Give specified player all items (useful for taking away all items ironically)
 
 **INPUT1:** Player to give to
 
@@ -524,11 +525,11 @@ stard_spawn_entity('Isanth-VI', "Doom", '2 2 2', -1, 1);
 
 **INPUT1:** Blueprint to use
 
-**INPUT2:** Name to give the entity (carefull, this needs to be unique in the game
+**INPUT2:** Name to give the entity (careful, this needs to be unique in the game
 
-**INPUT3:** Sector to spawn the entity in (space seperated list)
+**INPUT3:** Sector to spawn the entity in (space separated list)
 
-**INPUT4:** POS to spawn the entity in (space seperated list)
+**INPUT4:** POS to spawn the entity in (space separated list)
 
 **INPUT5:** Faction id of the faction the entity is to belong to
 
@@ -572,7 +573,7 @@ foreach my $ship (keys %ships) {
 #### stard_faction_mod_relations
 **DESC:** Set the relations between two factions
 
-**INPUT1:** faction id of firest faction
+**INPUT1:** faction id of first faction
 
 **INPUT2:** faction id of second faction
 
@@ -593,7 +594,7 @@ stard_faction_mod_relations(10001, 10002, 'enemy');
 #### stard_faction_set_all_relations
 **DESC:** Set the relations between all factions
 
-**INPUT1:** relation (ally,enemy, or neutral
+**INPUT1:** relation (ally,enemy, or neutral)
 
 **OUTPUT:** 1 if success, 0 if failure
 
