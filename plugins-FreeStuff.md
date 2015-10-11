@@ -8,7 +8,7 @@ The FreeStuff plugin provides a method to allow players on the server get get ce
 ## Config
 freestuff.cfg is the config file to use to determine what items are available for retrieval. It is located at /var/starmade/stard/plugins/FreeStuff/freestuff.cfg.
 
-Examples of items
+**Config Example:**
 ```
 # allow player to type !get rocket_launcher and get a rocket launcher.
 [rocket_launcher]
