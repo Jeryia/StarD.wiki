@@ -127,3 +127,8 @@ setup_core_env("../..");
 chat_messages("[CHANNELROUTER] RECEIVED MESSAGE ON Server(0): [CHAT][sender=Jeryia][receiverType [message=hi guys]");
 ```
 
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
