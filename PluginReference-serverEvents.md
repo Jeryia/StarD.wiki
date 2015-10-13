@@ -12,3 +12,9 @@ This section describes the events that StarD checks for on a given server. If th
 * playerLogout - Triggered when a player dies. Called as `./serverEvents/playerLogout <player>.`
 * playerLogin - Triggered when a player dies. Called as `./serverEvents/playerLogin <player>. `
 * playerSpawn - Triggered when a player dies. Called as `./serverEvents/playerSpawn <player> <account>.`
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
