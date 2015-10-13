@@ -24,3 +24,6 @@ This provides the player with a method to store their hard earned credits in a b
 
 
 
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
