@@ -22,3 +22,9 @@ freestuff.cfg is the config file to use to determine what items are available fo
 [reactor]
     name=power reactor
 ```
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
