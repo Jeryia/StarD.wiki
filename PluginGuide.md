@@ -30,7 +30,9 @@ Let's create the command !hello that will broadcast a message out to the server.
 #!perl
 
 # Load stard library
-require "../../lib/stard_lib.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 
 # Tell stard where it's home is
 stard_setup_run_env("../..");
@@ -44,7 +46,9 @@ Run the command chmod 755 against the file you just created. Now load up starmad
 
 Now let me explain what each of those lines do:
 ```
-require "../../lib/stard_lib.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 ```
 
 This loads the main stard library, it's called the way it is as stard always launches a command with it's current directory as the plugin's home directory. So when it call hello, it changes the directory to /var/starmade/stard/plugins/MyPlugin and executes ./commands/hello
@@ -66,7 +70,9 @@ It's important to note that each command will get the player that called it as t
 #!perl
 
 # Load stard library
-require "../../lib/stard_lib.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 
 # Tell stard where it's home is
 stard_setup_run_env("../..");
@@ -98,7 +104,9 @@ First we need to create the directory serverEvents in our plugin's directory. It
 #!perl
 
 # Load stard library
-require "../../lib/stard_lib.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 
 # Tell stard where it's home is
 stard_setup_run_env("../..");
@@ -124,7 +132,9 @@ To create a daemon, simply create a file named daemon in your plugin's directory
 #!perl
 
 # Load stard library
-require "../../lib/stard_lib.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 
 # Tell stard where it's home is
 stard_setup_run_env("../..");
