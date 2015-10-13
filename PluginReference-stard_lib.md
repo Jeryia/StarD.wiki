@@ -874,3 +874,9 @@ if(!change_sector_for('xyz', '2 2 2')) {
     stard_broadcast(stard_last_output());
 }
 ```
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
