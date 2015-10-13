@@ -157,3 +157,9 @@ If you login you should notice that you are receiving credits every 30 seconds.
 * To see what functions are available in the stard_lib and other useful information, see the [[PluginReference]] section
 
 * There are several example plugins located in /var/starmade/stard/plugins.sample/ if you need examples.
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
