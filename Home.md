@@ -24,3 +24,9 @@ Information on the stock plugins that are located in /var/starmade/stard/plugins
 * [[Base|plugins/Base]]
 * [[Bank|plugins/Bank]]
 * [[FreeStuff|plugins/FreeStuff]]
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
