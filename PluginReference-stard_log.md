@@ -12,7 +12,9 @@ This provides a standardized logging format for whatever wants to use it.
 ```
 #!perl
 
-require "../../lib/stard_log.pm";
+use lib("../../lib");
+use stard_log;
+use stard_core;
 
 set_loglevel(2);
 ```
@@ -28,7 +30,9 @@ set_loglevel(2);
 ```
 #!perl
 
-require "../../lib/stard_log.pm";
+use lib("../../lib");
+use stard_log;
+use stard_core;
 set_loglevel(5);
 
 stdout_log("OMG! This program started!", 2);
@@ -44,8 +48,9 @@ stdout_log("OMG! This program started!", 2);
 **EXAMPLE:**
 ```
 #!perl
-
-require "../../lib/stard_log.pm";
+use lib("../../lib");
+use stard_log;
+use stard_core;
 
 print gen_logmessage("test message");
 ```
