@@ -13,7 +13,9 @@ The stard_core library provides internal functionality to StarD itself. Generall
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 my @plugins = @{get_active_plugin_list()};
@@ -33,7 +35,9 @@ print "Active Plugins: @plugins\n";
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 my @plugins = @{get_active_plugin_list()};
@@ -51,7 +55,9 @@ print "Active Plugins: @plugins\n";
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 validate_plugins();
@@ -69,7 +75,9 @@ validate_plugins();
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 plugin_server_event("playerDeath", "Jeryia", '');
@@ -89,7 +97,9 @@ plugin_server_event("playerDeath", "Jeryia", '');
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 plugin_command("help", "Jeryia");
@@ -105,7 +115,9 @@ plugin_command("help", "Jeryia");
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 server_messages("[SERVER][SPAWN] SPAWNING NEW CHARACTER FOR PlS[Jeryia [Jeryia]*; id(3)(2)f(0)]");
@@ -121,7 +133,9 @@ server_messages("[SERVER][SPAWN] SPAWNING NEW CHARACTER FOR PlS[Jeryia [Jeryia]*
 #!perl
 
 #Setup core environment
-require "../../lib/stard_core.pm";
+use lib("../../lib");
+use stard_lib;
+use stard_core;
 setup_core_env("../..");
 
 chat_messages("[CHANNELROUTER] RECEIVED MESSAGE ON Server(0): [CHAT][sender=Jeryia][receiverType [message=hi guys]");
