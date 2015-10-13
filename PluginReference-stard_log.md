@@ -49,3 +49,9 @@ require "../../lib/stard_log.pm";
 
 print gen_logmessage("test message");
 ```
+
+
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
