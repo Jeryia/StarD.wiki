@@ -14,7 +14,6 @@ stard_lib is the primary library for running commands against the starmade serve
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_broadcast("Wahoo");
@@ -31,7 +30,6 @@ stard_broadcast("Wahoo");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 stard_stdlib_set_debug(1);
 
@@ -53,7 +51,6 @@ stard_broadcast("Wahoo");
 #!perl
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %config = %{stard_read_config('../../stard.cfg')};
@@ -74,7 +71,6 @@ print "Plugins: $config{General}{plugins}\n";
 #!perl
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_cmd("/pm", "Jeryia", "hello");
@@ -94,7 +90,6 @@ stard_cmd("/pm", "Jeryia", "hello");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_broadcast("Hello Everyone!");
@@ -115,7 +110,6 @@ stard_broadcast("Hello Everyone!");
 #!perl
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_pm("Jeryia", "Hello Jeryia!");
@@ -132,7 +126,6 @@ stard_pm("Jeryia", "Hello Jeryia!");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_run_if_admin("Jeryia");
@@ -155,7 +148,6 @@ s operation.
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 if(stard_is_admin("Jeryia")) {
@@ -178,7 +170,6 @@ else {
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my @admins = @{stard_admin_list()};
@@ -216,7 +207,6 @@ ip            The player's ip address
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %player_list = %{stard_player_list()};
@@ -256,7 +246,6 @@ ip            The player's ip address
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %player_info = %{stard_player_list("Jeryia")};
@@ -280,7 +269,6 @@ stard_broadcast("Jeryia is at sector: $player_info{sector}");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_create("Alpha Squadron", "Jeryia");
@@ -300,7 +288,6 @@ stard_faction_create("Alpha Squadron", "Jeryia");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_delete(10001);
@@ -330,7 +317,6 @@ points        number of faction points
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %faction_list = %{stard_faction_list_bid()};
@@ -363,7 +349,6 @@ points        number of faction points
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %faction_list = %{stard_faction_list_bname()};
@@ -385,7 +370,6 @@ stard_broadcast("Faction Alpha Squadron has id: $faction_list{Alpha Squadron}{id
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my @members = @{stard_faction_list_members(10001)};
@@ -409,7 +393,6 @@ stard_broadcast("Faction 10001 has members: @members");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_give_credits("Jeryia", 1000000);
@@ -433,7 +416,6 @@ stard_give_credits("Jeryia", 1000000);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_give_item("Jeryia", "Thrusters", 1);
@@ -457,7 +439,6 @@ stard_give_item("Jeryia", "Thrusters", 1);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_give_item("Jeryia", 1, 1);
@@ -479,7 +460,6 @@ stard_give_item("Jeryia", 1, 1);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_give_all_items("Jeryia", -20000);
@@ -505,7 +485,6 @@ stard_give_all_items("Jeryia", -20000);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_despawn_sector('', 'all', 0, '2 2 2');
@@ -530,7 +509,6 @@ stard_despawn_sector('', 'all', 0, '2 2 2');
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_despawn_all('', 'all', 0);
@@ -557,7 +535,6 @@ stard_despawn_all('', 'all', 0);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_spawn_entity('Isanth-VI', "Doom", '2 2 2', -1, 1);
@@ -586,7 +563,6 @@ stard_spawn_entity('Isanth-VI', "Doom", '2 2 2', -1, 1);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_spawn_entity_pos('Isanth-VI', "Doom", '2 2 2', '100 0 0', -1, 1);
@@ -605,7 +581,6 @@ stard_spawn_entity_pos('Isanth-VI', "Doom", '2 2 2', '100 0 0', -1, 1);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %ships = %{stard_spawn_entity_pos()};
@@ -634,7 +609,6 @@ foreach my $ship (keys %ships) {
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_mod_relations(10001, 10002, 'enemy');
@@ -653,7 +627,6 @@ stard_faction_mod_relations(10001, 10002, 'enemy');
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_set_all_relations('neutral');
@@ -674,7 +647,6 @@ stard_faction_set_all_relations('neutral');
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_add_member("Jeryia", 10001);
@@ -695,7 +667,6 @@ stard_faction_add_member("Jeryia", 10001);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_faction_del_member("Jeryia", 10001);
@@ -716,7 +687,6 @@ stard_faction_del_member("Jeryia", 10001);
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_change_sector_for("Jeryia", '2 2 2');
@@ -739,7 +709,6 @@ stard_change_sector_for("Jeryia", '2 2 2');
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_sector_chmod('2 2 2', 'add', 'protect');
 ```
 
@@ -768,7 +737,6 @@ $sector_info{entity}{$name}{pos}
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 
@@ -794,7 +762,6 @@ foreach my $entity (keys %{$stard_sector_info{entity}}) {
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_set_spawn_player("Jeryia");
@@ -811,7 +778,6 @@ stard_set_spawn_player("Jeryia");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my %config = %{stard_read_starmade_server_config()};
@@ -833,7 +799,6 @@ stard_broadcast("Server spawn is at $config{DEFAULT_SPAWN_SECTOR_X} $config{DEFA
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my $max_players = stard_get_starmade_conf_field("MAX_CLIENTS");
@@ -855,7 +820,6 @@ stard_broadcast("Max players on this server: $max_players");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my $plugins = stard_get_main_conf_field("plugins");
@@ -879,7 +843,6 @@ stard_broadcast("Loaded plugins: $plugins");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 stard_teleport_to("Jeryia", '3.2 100.3 10');
@@ -901,7 +864,6 @@ stard_teleport_to("Jeryia", '3.2 100.3 10');
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my $distance = stard_loc_distance('1 1 1', '2 2 2');
@@ -924,7 +886,6 @@ stard_broadcast("sectors '1 1 1' and '2 2 2' are $distance apart");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 my $sector = stard_location_add('1 1 1', '2 2 2');
@@ -943,7 +904,6 @@ stard_broadcast("said sector: $sector");
 
 use lib("../../lib");
 use stard_lib;
-use stard_core;
 stard_setup_run_env('../..');
 
 if(!change_sector_for('xyz', '2 2 2')) {
