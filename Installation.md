@@ -13,7 +13,21 @@ Redistribution and use in source and binary forms, with or without modification,
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-## Before you install 
+## Normal installation
+### Regular install
+1. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
+2. chmod 755 ./stard-install.sh
+3. ./stard-install
+# Note this one will want to run as root, or ask for your sudo password as it installs init scripts, and creates a user (starmade) to run the server as.
+
+### Standalone
+1. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
+2. chmod 755 ./stard-install.sh
+3. ./stard-install standalone
+# Note this one does not require you to run it as root in any way, but will offer to install dependencies for you as root should you want to.
+
+## Install From Source
+### Before you install 
 Check to ensure you have the following dependencies installed:
 * perl >= 5
 * perl File::Basename module
@@ -26,7 +40,7 @@ Check to ensure you have the following dependencies installed:
 * java (You need this to run starmade)
 * StarMade-Starter.jar (Get it at http://www.starmade.org/download)
 
-## Installation Instructions
+### Installation Instructions
 
 1. First be sure you have the above dependencies installed.
 
@@ -65,7 +79,7 @@ Check to ensure you have the following dependencies installed:
 
 8. If both of those come back ok, you should be set :). If not, it is now safe to begin crying :'(
 
-## Troubleshooting
+### Troubleshooting
 Issue: Server won't start
 
 First, be sure you put the Starmade-Starter.jar in /var/starmade/tools/. Then check /var/starmade/stard/log/stard-launcher.out, to see if it appears to be doing something (it may be waiting for the StarMade-Starter to finish downloading starmade.
