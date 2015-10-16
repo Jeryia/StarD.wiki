@@ -15,15 +15,19 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ## Normal installation
 ### Regular install
-1. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
-2. chmod 755 ./stard-install.sh
-3. ./stard-install
+1. Download the StarMade-Starter.jar (Get it at http://www.starmade.org/download)
+2. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
+3. Place both the StarMade-Starter.jar and the stard-install.sh files in the some directory
+4. Run chmod 755 ./stard-install.sh
+5. ./stard-install
 # Note this one will want to run as root, or ask for your sudo password as it installs init scripts, and creates a user (starmade) to run the server as.
 
 ### Standalone
-1. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
-2. chmod 755 ./stard-install.sh
-3. ./stard-install standalone
+1. Download the StarMade-Starter.jar (Get it at http://www.starmade.org/download)
+2. Download the stard installer: https://github.com/Jeryia/StarD/releases/download/0.0.11/stard-install.sh
+3. Place both the StarMade-Starter.jar and the stard-install.sh files in the some directory
+4. chmod 755 ./stard-install.sh
+5. ./stard-install standalone
 # Note this one does not require you to run it as root in any way, but will offer to install dependencies for you as root should you want to.
 
 ## Install From Source
