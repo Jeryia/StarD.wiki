@@ -14,7 +14,6 @@ This provides a standardized logging format for whatever wants to use it.
 
 use lib("../../lib");
 use stard_log;
-use stard_core;
 
 set_loglevel(2);
 ```
@@ -32,7 +31,6 @@ set_loglevel(2);
 
 use lib("../../lib");
 use stard_log;
-use stard_core;
 set_loglevel(5);
 
 stdout_log("OMG! This program started!", 2);
@@ -50,7 +48,6 @@ stdout_log("OMG! This program started!", 2);
 #!perl
 use lib("../../lib");
 use stard_log;
-use stard_core;
 
 print gen_logmessage("test message");
 ```
