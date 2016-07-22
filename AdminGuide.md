@@ -50,24 +50,24 @@ This means, start the starmade server with 1GB(1024m) of memory, and allow it to
 ## StarD Configuration
 The main StarD configuration file is located in /var/starmade/stard/stard.cfg. This file controls how to it talks to starmade. Most of what's in there you shouldn't mess with, however, it does control what plugins to load.
 
+## Installing a Plugin
+1. Locate the plugin to be installed.
+2. Be sure to unzip or otherwise decompress the plugin (The plugin is a directory).
+3. Place the Plugin in /var/starmade/stard/plugins.disabled/.
+#### NOTE: Once a plugin is installed, it won't be used until it's loaded, see below for instructions on how to load a plugin
+
 ## Loading A Plugin
-1. First find a plugin you want to load. A few plugins that come with StarD are located in /var/starmade/stard/plugins.sample
-2. Be sure to unzip or otherwise decompress the plugin (The plugin is a directory). The sample plugins are already decompressed so you don't need to worry about that.
-3. Place the Plugin in /var/starmade/stard/plugins/. So for this excise we'll load the Base plugin using the command line:
-    ```
-    cp -rp /var/starmade/stard/plugins.sample/Base /var/starmade/stard/plugins/
-    ```
+1. To load a plugin it must first be installed (see the install section). If you are unsure if the plugin in installed run the !plugin list command in game. If it's installed it should show up in either the active or disabled plugins list.
 
-4. Next we will add the plugin to the list of plugins in the stard.cfg file. Open up /var/starmade/stard/stard.cfg with your favourite editor, and add Base to the plugins variable like so:
-    ```
-    # List of plugins to load (comma delimited)
-    # example loading the Base, Bank, and Havoc:
-    #plugin_list = Base,Bank,Havoc
-    plugin_list=Base
-    ```
-
-5. Now restart stard (sudo service stard restart should do it).
-6. You should now have the basic plugin loaded. Log in to your server, and type !core to check. If you get a ship core, thrusters and a power reactor from running that it's working :)
+2. To load a plugin simply type the command !plugin load <plugin name>. So If you wanted to load the Bank Plugin, simply type the following:
+```
+!plugin load Bank
+```
+## Unloading a Plugin
+1. Simply type !plugin unload <plugin name> in game to unload the plugin. For example if you want to unload the Bank Plugin type the following:
+```
+!plugin unload Bank
+```
 
 
 ## Logging
