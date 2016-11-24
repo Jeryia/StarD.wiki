@@ -5,8 +5,19 @@ This section is here to provide information on the Libraries and serverEvents av
 ## serverEvents
 [[Server Events Reference|PluginReference/serverEvents]]
 
-
 ## Libraries
+These libraries are how your plugin will send commands, and request information from the starmade server.
+ * [[Starmade Base|PluginReference/Starmade::Base]]
+ * [[Starmade Faction|PluginReference/Starmade::Faction]]
+ * [[Starmade Map|PluginReference/Starmade::Map]]
+ * [[Starmade Message|PluginReference/Starmade::Message]]
+ * [[Starmade Misc|PluginReference/Starmade::Misc]]
+ * [[Starmade Player|PluginReference/Starmade::Player]]
+ * [[Starmade Regression|PluginReference/Starmade::Regression]]
+ * [[Starmade Sector|PluginReference/Starmade::Sector]]
+
+## Old Libraries
+These libraries are still in place with newer versions of stard, but use of them is discouraged. 
 * [[stard_core|PluginReference/stard_core]] - Provides internal functions of stard (generally you don't need this)
 * [[stard_lib|PluginReference/stard_lib]] - Provides functions for talking to the starmade server, and a few other useful things
 * [[stard_log|PluginReference/stard_log]] - Provides a standardized logging mechanism.
