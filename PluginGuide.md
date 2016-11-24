@@ -155,6 +155,20 @@ Run the same chmod on the daemon file `chmod 755 daemon`. For this change you wi
 
 If you login you should notice that you are receiving credits every 30 seconds.
 
+## Creating a Prerun script
+A prerun script is a script that runs before starmade itself is started. In fact stard will wait to start starmade until all of the plugin prerun scripts are finished, so make sure it runs quickly, and use them sparingly. To have a prerun script in your plugin simply create a file named prerun in your plugin folder and set it's permissions with `chmod 755 prerun`. 
+
+The same concepts for writing a prerun script as the other pieces apply. Generally use of a the starmade libraries are not needed in a prerun script as you cannot talk to the daemon, so I do not load them below. Here's an example prerun script:
+```
+#!perl
+
+mkdir('./data');
+
+```
+All this script does is create the data directory in the plugin's space.
+
+
+
 
 ## Tips for writing plugins
 
