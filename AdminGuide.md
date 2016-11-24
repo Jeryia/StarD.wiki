@@ -11,41 +11,45 @@ The daemon configuration file is located in /etc/sysconfig/stard or /etc/default
 
 ```
 #### stard 
-# Deamon configuration for the root level scripts.
+# Deamon configuration for the rool level scripts.
 
-# primary directory that starmade will function out of. (Don't mess with this unless you know what you're doing!)
-baseDir="/var/starmade"
+# primary directory that starmade will function out of. (Don't mess with this unless you know what your doing!)
+baseDir="//var/starmade"
+
+# Java initial RAM
+INITRAM=1024m
+
+# Java Maximum RAM
+MAXRAM=4096m
+
+# Port StarMade is to listen on
+PORT=4242
 
 # command that will be used to execute starmade
-EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
+EXEC="/usr/bin/java -Xms$INITRAM -Xmx$MAXRAM -jar StarMade.jar -server -port:$PORT"
 
-# user to run stard as (Don't mess with this unless you know what you're doing!)
+# user to run stard as (Don't mess with this unless you know what your doing!)
 USER="starmade"
 
-# group to run stard as (Don't mess with this unless you know what you're doing!)
+# group to run stard as (Don't mess with this unless you know what your doing!)
 GROUP="starmade"
 
 # Amount of warning to give users before the server shuts down or restarts
 SHUTDOWN_TIME="10"
 
-# Directory to run stard out of (Don't mess with this unless you know what you're doing!)
+# Directory to run stard out of
 SERVER_DIR="$baseDir/StarMade"
 
-# Location to backup the server area to (Don't mess with this unless you know what you're doing!)
+# Location to backup the server area
 BACKUP_DIR="$baseDir/StarMade-backup"
 
 # If set to 1, server will automatically restart on crash
-AUTO_RESTART=0
+AUTO_RESTART=1
 
-# Hybridize (Don't mess with this unless you know what you're doing!)
+# Hybridize (don't turn this on unless you know what your doing!)
 HYBRIDIZE=0
-```
-Largely the items should be self explanatory. Note that the EXEC command can be used to set the amount of memory the starmade daemon has available.
-```
-EXEC="/usr/bin/java -Xms128m -Xmx4096m -jar StarMade.jar -server"
-```
-This means, start the starmade server with 1GB(1024m) of memory, and allow it to grow up to 4GB(4096m).
 
+```
 
 ## StarD Configuration
 The main StarD configuration file is located in /var/starmade/stard/stard.cfg. This file controls how to it talks to starmade. Most of what's in there you shouldn't mess with, however, it does control what plugins to load.
@@ -57,7 +61,7 @@ The main StarD configuration file is located in /var/starmade/stard/stard.cfg. T
 #### NOTE: Once a plugin is installed, it won't be used until it's loaded, see below for instructions on how to load a plugin
 
 ## Loading A Plugin
-1. To load a plugin it must first be installed (see the install section). If you are unsure if the plugin in installed run the !plugin list command in game. If it's installed it should show up in either the active or disabled plugins list.
+1. To load a plugin it must first be installed (see the install section). If you are unsure if the plugin is installed run the !plugin list command in game. If it's installed it should show up in either the active or disabled plugins list.
 
 2. To load a plugin simply type the command !plugin load <plugin name>. So If you wanted to load the Bank Plugin, simply type the following:
 ```
