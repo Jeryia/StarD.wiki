@@ -5,6 +5,7 @@ This section describes the events that StarD checks for on a given server. If th
 * sectorChange - Triggered when a player changes sectors. Called as `./serverEvents/sectorChange <entity> <player> <old_sector> <new_sector>`
 * entityDestroyed - Triggered when an entity is removed from the game such as when it finishes overheating. Called as `./serverEvents/entityDestroyed <entity>`
 * entityFaction - Triggered when an entity joins a faction. Called as `./serverEvents/entityFaction <entity> <faction_id>`
+* entityOverheat - Triggered when an entity starts overheating. Called as `./serverEvents/entityOverheat <entity>`
 * entityUnFaction - Triggered when an entity's faction block is removed. Called as `./serverEvents/entityUnFaction <entity>`
 * playerUnFaction - Triggered when a player leaves a faction. Called as `./serverEvents/playerUnFaction <player> <faction_id>`
 * playerFaction - Triggered when a player joins a faction. Called as `./serverEvents/playerFaction <player> <faction_id>`
