@@ -5,7 +5,9 @@ This library is the core of the starmade commands library. Every library labeled
 
 #### starmade_setup_lib_env
 **DESC:** setup up basic variables for the stard library. This tells the library where stard's home folder is (by default /var/starmade/stard) but we can't be sure so anyone who calls this library needs to tell it where stard is located.
+
 **INPUT1:** location of stard home
+
 **EXAMPLE:**
 ```
 #!perl
