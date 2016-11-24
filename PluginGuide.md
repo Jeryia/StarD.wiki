@@ -16,7 +16,7 @@ The main concept that you must understand to write a plugin is the plugin direct
 
 With the creation of that directory, you have a plugin. If you were to place that directory in the stard plugins directory, and add it to the plugin list, stard would happily load it. However, your plugin doesn't do anything, as you haven't written anything in it yet.
 
-Move the directory you created to the plugins folder for stard, by default this is located in /var/starmade/stard/plugins. In our example this would be: mv MyPlugin /var/starmade/stard/plugins/. Now open /var/starmade/stard/stard.cfg and add MyPlugin to the plugin list (should look something like this plugins=MyPlugin). Now restart stard (this will take a few seconds).
+Move the directory you created to the plugins folder for stard, by default this is located in /var/starmade/stard/plugins. In our example this would be: mv MyPlugin /var/starmade/stard/plugins/.
 
 
 ## Creating a Server Command
