@@ -14,7 +14,11 @@ These libraries are how your plugin will send commands, and request information 
  * [[Starmade Misc|PluginReference/Starmade::Misc]]
  * [[Starmade Player|PluginReference/Starmade::Player]]
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
- * [[Starmade Sector|PluginReference/Starmade::Sector]]
+ * [[Starmade Regression|PluginReference/Starmade::Regression]]
+ * [[Stard Base|PluginReference/Stard::Base]]
+ * [[Stard Log|PluginReference/Stard::Log]]
+ * [[Stard Multiplexer|PluginReference/Stard::Multiplexer]]
+ * [[Stard Plugin|PluginReference/Stard::Plugin]]
 
 ## Old Libraries
 These libraries are still in place with newer versions of stard, but use of them is discouraged. 
