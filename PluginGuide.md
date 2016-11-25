@@ -136,7 +136,7 @@ use Starmade::Player;
 starmade_setup_lib_env("../..");
 
 while ( 1 == 1 ) {
-	my %player_list = %{stard_player_list()};
+	my %player_list = %{starmade_player_list()};
 	my @players = keys %player_list;
 
 	foreach my $player, (@players) {
