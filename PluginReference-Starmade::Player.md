@@ -205,8 +205,11 @@ starmade_god_mode("Jeryia", 1);
 
 #### starmade_invisibility_mode
 **DESC:** Change the invisability mode status of a player
+
 **INPUT1:** player name
+
 **INPUT2:** (boolean) true to activate invisability mode, false to deactivate
+
 **OUTPUT:** (boolean) true if successful
 
 **EXAMPLE:**
