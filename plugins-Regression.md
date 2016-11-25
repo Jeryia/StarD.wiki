@@ -12,5 +12,5 @@ It is generally not recommended to load this plugin on an active server as it ma
  * faction  - Testing of the faction oriented library functionality.
  * sector - Testing of the sector oriented library functionality
  * map - Testing of the stard mapping functions for placing and removing things at scale.
- * plugin - Test all loaded plugins with a configured .regression.
+ * plugin - Test all loaded plugins with a configured .regression file.
  * multiplexer - Tests the Multiplexer library's ability to interpret the starmade log.
