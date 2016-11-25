@@ -38,6 +38,16 @@ stdout_log('displayed', 2);
 
 #### gen_logmessage
 **DESC:** Generate the text for a log message and return it
+
 **INPUT1:** message
+
 **OUTPUT:** log text
 
+**EXAMPLE:**
+```
+#!perl
+use lib("../../lib");
+use Starmade::Base;
+
+my $log_message = gen_logmessage('test');
+```
