@@ -3,5 +3,6 @@
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
  * [[Plugin Reference Manual|PluginReference]]
+
 ### Stock Plugins
  * 
