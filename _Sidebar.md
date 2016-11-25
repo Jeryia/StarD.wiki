@@ -2,7 +2,19 @@
  * [[How to Install|Installation]]
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
+----
 
+## Stock Plugins
+* [[Base|plugins/Base]]
+* [[Bank|plugins/Bank]]
+* [[Bounty|plugins/Bounty]]
+* [[ConfigSet|plugins/ConfigSet]]
+* [[FreeStuff|plugins/FreeStuff]]
+* [[GodlyAdmins|plugins/GodlyAdmins]]
+* [[InvisAdmins|plugins/InvisAdmins]]
+* [[LastLogin|plugins/LastLogin]]
+* [[Marauders|plugins/Marauders]]
+* [[Regression|plugins/Regression]]
 ----
 
 ## [[Plugin Reference Manual|PluginReference]]
@@ -21,9 +33,3 @@
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
  * [[Starmade Sector|PluginReference/Starmade::Sector]]
 
-----
-
-## Stock Plugins
-* [[Base|plugins/Base]]
-* [[Bank|plugins/Bank]]
-* [[FreeStuff|plugins/FreeStuff]]
