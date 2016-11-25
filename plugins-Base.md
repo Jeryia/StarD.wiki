@@ -7,6 +7,7 @@ The Base plugin provides some very basic commands to the server.
 
 ### !help <topic>
 **DESC:** Prints out help information on all loaded plugins. It does this by reading the help.txt file in every plugin's directory. You can also select a topic if other plugins offer other topics to get help on.
+
 **INPUT1:** topic to get info on
 
 ### !limits
