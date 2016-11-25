@@ -1,9 +1,9 @@
-### [[StarD|Home]]
+## [[StarD|Home]]
  * [[How to Install|Installation]]
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
 
-### [[Plugin Reference Manual|PluginReference]]
+## [[Plugin Reference Manual|PluginReference]]
 #### [[Server Events Reference|PluginReference/serverEvents]]
 #### Libraries
  * [[Stard Base|PluginReference/Stard::Base]]
@@ -19,7 +19,7 @@
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
 
-### Stock Plugins
+## Stock Plugins
 * [[Base|plugins/Base]]
 * [[Bank|plugins/Bank]]
 * [[FreeStuff|plugins/FreeStuff]]
