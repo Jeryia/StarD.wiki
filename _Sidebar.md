@@ -19,7 +19,7 @@
  * [[Starmade Misc|PluginReference/Starmade::Misc]]
  * [[Starmade Player|PluginReference/Starmade::Player]]
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
- * [[Starmade Regression|PluginReference/Starmade::Regression]]
+ * [[Starmade Sector|PluginReference/Starmade::Sector]]
 
 ----
 
