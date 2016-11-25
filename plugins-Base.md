@@ -15,11 +15,17 @@ The Base plugin provides some very basic commands to the server.
 ### !motd
 **DESC:** Prints out the server's motd for the player in question (it's the starmade motd if one is set)
 
+### !plugin
+**DESC:** Allows for the loading and unloading of plugins. `!plugin list` will show the loaded and unloaded plugins. !plugin load `<plugin name>` allows the loading of a plugin. `!plugin unload <plugin name>` will unload a given plugin.
+
 ### !rules
 **DESC:** Prints out the contents of the rules.txt file either located in the /var/starmade/stard/plugins/Base/rules.txt or in /var/starmade/StarMade/rules.txt. This is intended to give the player information on the rules of the server
 
 ### !shipcore
 **DESC:** Does the same thing as !core
+
+### !stard
+**DESC:** Allows an admin to restart the stard backend (!stard restart), as well as check on the status of the stard deamons(!stard status).
 
 ### !stuck
 **DESC:** Only works in astronaut mode. Will teleport the player 1 sector away, and give them a ship core, a power reactor, and two thrusters.
