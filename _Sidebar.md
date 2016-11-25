@@ -2,7 +2,9 @@
  * [[How to Install|Installation]]
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
+
 ----
+
 ## [[Plugin Reference Manual|PluginReference]]
 #### [[Server Events Reference|PluginReference/serverEvents]]
 #### Libraries
@@ -18,7 +20,9 @@
  * [[Starmade Player|PluginReference/Starmade::Player]]
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
  * [[Starmade Regression|PluginReference/Starmade::Regression]]
+
 ----
+
 ## Stock Plugins
 * [[Base|plugins/Base]]
 * [[Bank|plugins/Bank]]
