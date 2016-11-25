@@ -1,4 +1,4 @@
-### StarD
+### [[StarD|Home]]
  * [[How to Install|Installation]]
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
