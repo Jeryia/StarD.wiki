@@ -60,54 +60,6 @@ To modify the ranges of all the weapons, I create my blockBehaviorConfig.xml wit
         </DamageBeam>
 </BlockBehavior>
 
-```<BlockBehavior>
-        <SalvageBeam>
-                <BasicValues>
-                        <Distance>0.013</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-        </SalvageBeam>
-        <PowerDrain>
-                <BasicValues>
-                        <Distance>0.027</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-         </PowerDrain>
-         <PowerSupply>
-                <BasicValues>
-                        <Distance>0.027</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-        </PowerSupply>
-        <ShieldDrain>
-                <BasicValues>
-                        <Distance>0.027</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-        </ShieldDrain>
-        <ShieldSupply>
-                <BasicValues>
-                        <Distance>0.027</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-        </ShieldSupply>
-        <RepairBeam>
-                <BasicValues>
-                        <Distance>0.014</Distance> <!-- 1 is equal to 100% sector radius --> <!-- timeBetweenHits = 1 / (unitSize^pow)*mult -->
-                </BasicValues>
-        </RepairBeam>
-        <Cannon>
-                <BasicValues>
-                        <Distance>0.114</Distance> <!-- 1 is equal to 100% sector radius -->
-                </BasicValues>
-        </Cannon>
-        <DumbMissile>
-                <BasicValues>
-                        <Distance>0.183</Distance> <!-- 1 is equal to 100% sector radius -->
-                </BasicValues>
-        </DumbMissile>
-        <DamageBeam>
-                <BasicValues>
-                        <Distance>0.057</Distance> <!-- 1 is equal to 100% sector radius, reduced range versus other weapons to compensate for beams instant travel time -->
-                </BasicValues>
-        </DamageBeam>
-</BlockBehavior>
-
 ```
 If the format of this file seems archaic, you may wish to read up on how xml files are structured. Then this might make more sense.
 
