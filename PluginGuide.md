@@ -25,20 +25,19 @@ A server command is an action that is performed when a starmade player types !na
 
 Before you make your own command, you need to add a commands directory inside your plugin's directory. Create a directory in your plugin's directory named commands. So you should now have a directory structure that looks like this: /var/starmade/stard/plugins/MyPlugin/commands.
 
-Let's create the command !hello that will broadcast a message out to the server. Open your favorite editor, and create a file named hello in the commands directory you just created.
+Let's create the command !hello that will broadcast a message out to the server. Open your favourite editor, and create a file named hello in the commands directory you just created.
 ```
 #!perl
 
 # Load stard library
-use lib("../../lib");
-use stard_lib;
-use stard_core;
+use lib("../../lib/perl");
+use Starmade::Message;
 
 # Tell stard where it's home is
-stard_setup_run_env("../..");
+starmade_setup_lib_env("../..");
 
 # broadcast the message Hello World to all players on the server
-stard_broadcast("Hello World");
+starmade_broadcast("Hello World");
 
 ```
 
@@ -46,22 +45,21 @@ Run the command chmod 755 against the file you just created. Now load up starmad
 
 Now let me explain what each of those lines do:
 ```
-use lib("../../lib");
-use stard_lib;
-use stard_core;
+use lib("../../lib/perl");
+use Starmade::Message;
 ```
 
-This loads the main stard library, it's called the way it is as stard always launches a command with it's current directory as the plugin's home directory. So when it call hello, it changes the directory to /var/starmade/stard/plugins/MyPlugin and executes ./commands/hello
+This loads the main starmade library for sending message to the player, it's called the way it is as stard always launches a command with it's current directory as the plugin's home directory. So when it calls hello, it changes the directory to /var/starmade/stard/plugins/MyPlugin and executes ./commands/hello
 ```
-stard_setup_run_env("../..");
+starmade_setup_lib_env("../..");
 ```
 
 This is executed to tell the stard commands where the main directory is for stard. This is so it knows where to find it's configuration file, and other commands.
 ```
-stard_broadcast("Hello World");
+starmade_broadcast("Hello World");
 ```
 
-This is calling a function in the stard library (stard_lib.pm) that talks to starmade and broadcasts a message to all players. In this case, "Hello World".
+This is calling a function in the stard library (Starmade::Message) that talks to starmade and broadcasts a message to all players. In this case, "Hello World".
 
 
 It's important to note that each command will get the player that called it as the first argument, and then whatever the player types as the other arguments. So let's create a command that uses arguments. Create the file in the commands directory called !give_credits
@@ -70,12 +68,12 @@ It's important to note that each command will get the player that called it as t
 #!perl
 
 # Load stard library
-use lib("../../lib");
-use stard_lib;
-use stard_core;
+use lib("../../lib/perl");
+use Starmade::Message;
+use Starmade::Player;
 
 # Tell stard where it's home is
-stard_setup_run_env("../..");
+starmade_setup_lib_env("../..");
 
 # The first argument is the player that called the command
 my $player = $ARGV[0];
@@ -84,8 +82,8 @@ my $recipient = $ARGV[1];
 # The third argument is the amount to give the recipient.
 my $amount = $ARGS[2];
 
-stard_give_credits($recipient, $amount);
-stard_pm($recipient, "$player has given you $amount credits!");
+starmade_give_credits($recipient, $amount);
+starmade_pm($recipient, "$player has given you $amount credits!");
 
 ```
 
@@ -104,16 +102,15 @@ First we need to create the directory serverEvents in our plugin's directory. It
 #!perl
 
 # Load stard library
-use lib("../../lib");
-use stard_lib;
-use stard_core;
+use lib("../../lib/perl");
+use Starmade::Message;
 
 # Tell stard where it's home is
-stard_setup_run_env("../..");
+starmade_setup_lib_env("../..");
 
 my $player = $ARGV[0];
 
-stard_broadcast("$player has Spawned!");
+starmade_broadcast("$player has Spawned!");
 
 ```
 
@@ -132,19 +129,18 @@ To create a daemon, simply create a file named daemon in your plugin's directory
 #!perl
 
 # Load stard library
-use lib("../../lib");
-use stard_lib;
-use stard_core;
+use lib("../../lib/perl");
+use Starmade::Player;
 
 # Tell stard where it's home is
-stard_setup_run_env("../..");
+starmade_setup_lib_env("../..");
 
 while ( 1 == 1 ) {
 	my %player_list = %{stard_player_list()};
 	my @players = keys %player_list;
 
 	foreach my $player, (@players) {
-		stard_give_credits($player, 10000);
+		starmade_give_credits($player, 10000);
 	}
 	sleep 30;
 }
@@ -180,7 +176,7 @@ All this script does is create the data directory in the plugin's space.
 
 * To see what functions are available in the stard_lib and other useful information, see the [[PluginReference]] section
 
-* There are several example plugins located in /var/starmade/stard/plugins.sample/ if you need examples.
+* There are several plugins located in /var/starmade/stard/plugins/ and /var/starmade/stard/plugins.disabled/ if you need examples.
 
 
 
