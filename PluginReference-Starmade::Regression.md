@@ -1,4 +1,4 @@
-# Starmade::Regression
+# Starmade Regression Lib
 Regression testing functions for regression testing plugins.
 ## Functions
 #### test_result
@@ -65,3 +65,7 @@ starmade_setup_lib_env('../..');
 # launch the entityOverheat event (needs to exist for the launching plugin)
 test_event("entityOverheat", "myship_123");
 ```
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
