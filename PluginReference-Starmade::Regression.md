@@ -24,10 +24,14 @@ test_result("testname - something", starmade_god_mode('Jeryia', 1));
 
 #### test_command
 **DESC:** Launches a cammand withing the plugin's directory. Note this is intended only for testing as it will only Launch tests for the current plugin
+
 **INPUT1:** command name
+
 **INPUT2-*:** args
+
 **OUTPUT:** return code
 
+**EXAMPLE:**
 ```
 #!perl
 
