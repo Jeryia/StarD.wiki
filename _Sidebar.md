@@ -2,6 +2,7 @@
  * [[How to Install|Installation]]
  * [[Administrator's Guide|AdminGuide]]
  * [[Writing Plugins|PluginGuide]]
+
 ----
 
 ## Stock Plugins
