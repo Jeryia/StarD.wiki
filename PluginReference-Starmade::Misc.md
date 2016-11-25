@@ -1,4 +1,4 @@
-# Starmade::Misc
+# Starmade Misc Lib
 Functions that don't really fit in any other category.
 
 ## Functions
@@ -72,3 +72,7 @@ my $sector = starmade_location_add('1 1 1', '2 2 2');
 
 starmade_broadcast("said sector: $sector");
 ```
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
