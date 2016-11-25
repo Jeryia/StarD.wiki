@@ -15,6 +15,7 @@
 * [[LastLogin|plugins/LastLogin]]
 * [[Marauders|plugins/Marauders]]
 * [[Regression|plugins/Regression]]
+
 ----
 
 ## [[Plugin Reference Manual|PluginReference]]
