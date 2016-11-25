@@ -23,7 +23,14 @@ StarD does not actually modify starmade in any way, it uses server commands to e
 Information on the stock plugins that are located in /var/starmade/stard/plugins.sample
 * [[Base|plugins/Base]]
 * [[Bank|plugins/Bank]]
+* [[Bounty|plugins/Bounty]]
+* [[ConfigSet|plugins/ConfigSet]]
 * [[FreeStuff|plugins/FreeStuff]]
+* [[GodlyAdmins|plugins/GodlyAdmins]]
+* [[InvisAdmins|plugins/InvisAdmins]]
+* [[LastLogin|plugins/LastLogin]]
+* [[Marauders|plugins/Marauders]]
+* [[Regression|plugins/Regression]]
 
 
 
