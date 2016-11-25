@@ -5,19 +5,19 @@ This provides the player with a method to store their hard earned credits in a b
 ### !balance
 **DESC:** Displays the player's current balance at the bank.
 
-### !deposit
+### !deposit \<amount\>
 **DESC:** Deposit credits from what the player has on hand into the bank.
 
 **INPUT1:** Amount to deposit
 
-### !pay
+### !pay \<player\> \<amount\>
 **DESC:** pay another player credits.
 
 **INPUT1:** player to pay
 
 **INPUT2:** amount to pay them
 
-### !withdraw
+### !withdraw \<amount\>
 **DESC:** Pull money out of the bank
 
 **INPUT1:** Amount to withdraw.
