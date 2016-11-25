@@ -4,7 +4,7 @@
  * [[Writing Plugins|PluginGuide]]
 
 ### [[Plugin Reference Manual|PluginReference]]
-#### 
+#### [[Server Events Reference|PluginReference/serverEvents]]
 #### Libraries
  * [[Stard Base|PluginReference/Stard::Base]]
  * [[Stard Log|PluginReference/Stard::Log]]
