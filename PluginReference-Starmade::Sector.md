@@ -1,4 +1,4 @@
-# Starmade::Sector
+# Starmade Sector Lib
 
 ## Functions:
 
@@ -177,3 +177,6 @@ starmade_setup_run_env('../..');
 starmade_spawn_entity_pos('Isanth-VI', "Doom", '2 2 2', '100 0 0', -1, 1);
 ```
 
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH
