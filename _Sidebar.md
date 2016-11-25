@@ -5,4 +5,6 @@
  * [[Plugin Reference Manual|PluginReference]]
 
 ### Stock Plugins
- * 
+* [[Base|plugins/Base]]
+* [[Bank|plugins/Bank]]
+* [[FreeStuff|plugins/FreeStuff]]
