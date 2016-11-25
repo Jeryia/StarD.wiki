@@ -14,7 +14,7 @@ In order to get started, you will need to be on the server running StarD, and ha
 
 The main concept that you must understand to write a plugin is the plugin directory (some may think of this as a folder). To start making a plugin, create a directory with the name of the plugin you want to make. For the purpose of this exercise we'll use the name MyPlugin.
 
-With the creation of that directory, you have a plugin. If you were to place that directory in the stard plugins directory, and add it to the plugin list, stard would happily load it. However, your plugin doesn't do anything, as you haven't written anything in it yet.
+With the creation of that directory, you have a plugin. If you were to place that directory in the stard plugins directory, stard would happily load it. However, your plugin doesn't do anything, as you haven't written anything in it yet.
 
 Move the directory you created to the plugins folder for stard, by default this is located in /var/starmade/stard/plugins. In our example this would be: mv MyPlugin /var/starmade/stard/plugins/.
 
@@ -49,7 +49,7 @@ use lib("../../lib/perl");
 use Starmade::Message;
 ```
 
-This loads the main starmade library for sending message to the player, it's called the way it is as stard always launches a command with it's current directory as the plugin's home directory. So when it calls hello, it changes the directory to /var/starmade/stard/plugins/MyPlugin and executes ./commands/hello
+This loads the main starmade library for sending messages to the player, it's called the way it is as stard always launches a command with it's current directory as the plugin's home directory. So when it calls hello, it changes the directory to /var/starmade/stard/plugins/MyPlugin and executes ./commands/hello
 ```
 starmade_setup_lib_env("../..");
 ```
@@ -147,7 +147,7 @@ while ( 1 == 1 ) {
 
 ```
 
-Run the same chmod on the daemon file `chmod 755 daemon`. For this change you will need to restart stard, as it only launches daemons when it starts, this can be done with the `service stard restart` command as root.
+Run the same chmod on the daemon file `chmod 755 daemon`. For this change you will need to restart stard, as it only launches daemons when it starts, this can be done with the `service stard restart` command as root or ingame as an admin with the command `!stard restart`.
 
 If you login you should notice that you are receiving credits every 30 seconds.
 
