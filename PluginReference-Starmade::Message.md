@@ -1,4 +1,4 @@
-# Starmade::Message
+# Starmade Message Lib
 Provides mechanisms for messaging the players on the server.
 
 ## Functions
@@ -56,3 +56,7 @@ starmade_setup_lib_env('../..');
 
 starmade_countdown(120, "Test 2 minute countdown");
 ```
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH

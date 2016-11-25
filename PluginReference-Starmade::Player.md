@@ -1,4 +1,4 @@
-# Starmade::Player
+# Starmade Player Lib
 Player oriented actions.
 
 ## Functions
@@ -346,3 +346,7 @@ starmade_setup_lib_env('../..');
 
 starmade_set_spawn_player("Jeryia");
 ```
+
+------
+The makers of stard are completely unrelated to the owners of StarMade. This is not an official product of StarMade.
+StarMade™ is a registered trademark of Schine GmbH

@@ -1,4 +1,4 @@
-# Starmade::Map
+# Starmade Map Lib
 
 This provides a standardized method to place objects on a starmade map
 

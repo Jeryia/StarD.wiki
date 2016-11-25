@@ -1,4 +1,4 @@
-# Starmade::Faction
+# Starmade Faction Lib
 
 #### starmade_faction_create
 **DESC:** Creates a faction with a given leader

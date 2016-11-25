@@ -1,4 +1,4 @@
-# Starmade::Base
+# Starmade Base Lib
 This library is the core of the starmade commands library. Every library labeled starmade requires this one (though they will call this library themselves).
 
 ## Functions
